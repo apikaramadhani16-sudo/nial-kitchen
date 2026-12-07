@@ -1,7 +1,7 @@
 /**
  * Resolves an image path from backend storage or static assets.
  * Ensures relative storage paths (e.g. /storage/payment-proofs/...)
- * are mapped to the correct backend host (http://127.0.0.1:8001).
+ * are mapped to the configured backend host.
  */
 export const getImageUrl = (path) => {
   if (!path) return '';
@@ -25,7 +25,7 @@ export const getImageUrl = (path) => {
   }
 
   // For backend storage paths (e.g. /storage/...)
-  const backendBase = 'http://127.0.0.1:8001';
+  const backendBase = new URL(import.meta.env.VITE_API_URL).origin;
   return `${backendBase}${cleanPath}`;
 };
 
