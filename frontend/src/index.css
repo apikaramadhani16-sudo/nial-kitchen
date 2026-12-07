@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Render standard '&' glyph instead of Playfair Display's ornate ampersand across all weights */
+@font-face {
+  font-family: 'CleanAmpersand';
+  src: local('Plus Jakarta Sans'), local('Segoe UI'), local('Arial'), local('Helvetica Neue'), local('Roboto');
+  font-weight: 400 500;
+  font-style: normal;
+  unicode-range: U+0026;
+}
+
+@font-face {
+  font-family: 'CleanAmpersand';
+  src: local('Plus Jakarta Sans Bold'), local('Plus Jakarta Sans SemiBold'), local('Segoe UI Semibold'), local('Segoe UI Bold'), local('Arial Bold'), local('Helvetica Neue Bold');
+  font-weight: 600 900;
+  font-style: normal;
+  unicode-range: U+0026;
+}
+
+@font-face {
+  font-family: 'CleanAmpersand';
+  src: local('Plus Jakarta Sans Italic'), local('Segoe UI Italic'), local('Arial Italic');
+  font-weight: 400 900;
+  font-style: italic;
+  unicode-range: U+0026;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF8EE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D5C2B6;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A8B99A;
+}

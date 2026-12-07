@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="100%" stop-color="#FCEFD8" />
+    </radialGradient>
+    <radialGradient id="crustGrad" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FADBB3" />
+      <stop offset="60%" stop-color="#D9822B" />
+      <stop offset="100%" stop-color="#8A4810" />
+    </radialGradient>
+    <radialGradient id="vlaGrad" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="70%" stop-color="#FEF08A" />
+      <stop offset="100%" stop-color="#FACC15" />
+    </radialGradient>
+    <radialGradient id="strawGrad" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF6B6B" />
+      <stop offset="70%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </radialGradient>
+    <radialGradient id="kiwiGrad" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ECFCCB" />
+      <stop offset="40%" stop-color="#84CC16" />
+      <stop offset="85%" stop-color="#4D7C0F" />
+      <stop offset="100%" stop-color="#3F6212" />
+    </radialGradient>
+    <radialGradient id="grapeGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C084FC" />
+      <stop offset="60%" stop-color="#7E22CE" />
+      <stop offset="100%" stop-color="#3B0764" />
+    </radialGradient>
+    <radialGradient id="pineGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="60%" stop-color="#EAB308" />
+      <stop offset="100%" stop-color="#CA8A04" />
+    </radialGradient>
+    <filter id="pieShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#56351F" flood-opacity="0.22" />
+    </filter>
+    <filter id="fruitShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="5" stdDeviation="4" flood-color="#56351F" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="800" height="600" fill="url(#bgGrad)" />
+
+  <!-- Decorative Flourishes -->
+  <circle cx="120" cy="100" r="80" fill="#F6C99E" opacity="0.25" />
+  <circle cx="700" cy="480" r="120" fill="#A8B99A" opacity="0.2" />
+  <circle cx="720" cy="120" r="40" fill="#F6C99E" opacity="0.3" />
+
+  <!-- Shadow Plate -->
+  <ellipse cx="400" cy="460" rx="300" ry="75" fill="#56351F" opacity="0.12" filter="blur(20px)" />
+
+  <!-- Pie Outer Crust (Fluted edge ring) -->
+  <g filter="url(#pieShadow)">
+    <ellipse cx="400" cy="340" rx="260" ry="160" fill="url(#crustGrad)" />
+    
+    <!-- Crust Wave Rims -->
+    <path d="M 145 340 
+             Q 150 280 180 250 Q 210 220 250 205 Q 300 185 350 180 Q 400 178 450 180 Q 500 185 550 205 Q 590 220 620 250 Q 650 280 655 340
+             Q 650 400 620 430 Q 590 460 550 475 Q 500 495 450 500 Q 400 502 350 500 Q 300 495 250 475 Q 210 460 180 430 Q 150 400 145 340 Z" 
+          fill="#C4701F" stroke="#8A4810" stroke-width="4" />
+
+    <!-- Pie Pastry Inner Wall -->
+    <ellipse cx="400" cy="338" rx="225" ry="132" fill="#E28B32" />
+
+    <!-- Vla / Custard Base -->
+    <ellipse cx="400" cy="336" rx="210" ry="120" fill="url(#vlaGrad)" stroke="#F59E0B" stroke-width="2" />
+    <!-- Creamy Vla Sheen -->
+    <ellipse cx="400" cy="326" rx="180" ry="95" fill="#FEF9C3" opacity="0.45" />
+
+    <!-- FRESH FRUIT TOPPINGS -->
+
+    <!-- 1. KIWI SLICES (Emerald Green with seeds) -->
+    <g filter="url(#fruitShadow)">
+      <!-- Kiwi Slice 1 (Left Back) -->
+      <g transform="translate(280, 280) rotate(-15)">
+        <ellipse cx="0" cy="0" rx="65" ry="46" fill="url(#kiwiGrad)" stroke="#65A30D" stroke-width="3"/>
+        <ellipse cx="0" cy="0" rx="22" ry="16" fill="#FEF08A"/>
+        <!-- Radial Seeds -->
+        <g fill="#1F2937">
+          <circle cx="28" cy="0" r="2.5"/><circle cx="-28" cy="0" r="2.5"/>
+          <circle cx="24" cy="12" r="2.5"/><circle cx="-24" cy="12" r="2.5"/>
+          <circle cx="24" cy="-12" r="2.5"/><circle cx="-24" cy="-12" r="2.5"/>
+          <circle cx="12" cy="18" r="2.5"/><circle cx="-12" cy="18" r="2.5"/>
+          <circle cx="12" cy="-18" r="2.5"/><circle cx="-12" cy="-18" r="2.5"/>
+        </g>
+      </g>
+
+      <!-- Kiwi Slice 2 (Right Mid) -->
+      <g transform="translate(500, 310) rotate(25)">
+        <ellipse cx="0" cy="0" rx="60" ry="42" fill="url(#kiwiGrad)" stroke="#65A30D" stroke-width="3"/>
+        <ellipse cx="0" cy="0" rx="20" ry="14" fill="#FEF08A"/>
+        <g fill="#1F2937">
+          <circle cx="25" cy="0" r="2"/><circle cx="-25" cy="0" r="2"/>
+          <circle cx="20" cy="10" r="2"/><circle cx="-20" cy="10" r="2"/>
+          <circle cx="20" cy="-10" r="2"/><circle cx="-20" cy="-10" r="2"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- 2. PINEAPPLE CHUNKS (Golden Tropical Yellow) -->
+    <g filter="url(#fruitShadow)">
+      <!-- Pineapple Chunk 1 (Top Center) -->
+      <path d="M 360 230 Q 410 215 450 235 Q 460 265 440 285 Q 390 290 355 270 Z" fill="url(#pineGrad)" stroke="#B45309" stroke-width="2"/>
+      <line x1="380" y1="235" x2="435" y2="275" stroke="#FDE047" stroke-width="3" opacity="0.6"/>
+      <line x1="425" y1="230" x2="375" y2="280" stroke="#FDE047" stroke-width="3" opacity="0.6"/>
+
+      <!-- Pineapple Chunk 2 (Bottom Left) -->
+      <path d="M 270 340 Q 320 330 350 360 Q 340 395 300 405 Q 260 380 270 340 Z" fill="url(#pineGrad)" stroke="#B45309" stroke-width="2"/>
+    </g>
+
+    <!-- 3. PURPLE GRAPES (Glossy Violet Grapes) -->
+    <g filter="url(#fruitShadow)">
+      <!-- Grape Cluster Right Top -->
+      <circle cx="460" cy="265" r="24" fill="url(#grapeGrad)"/>
+      <ellipse cx="452" cy="257" rx="6" ry="4" fill="#FFFFFF" opacity="0.6"/>
+
+      <circle cx="495" cy="275" r="22" fill="url(#grapeGrad)"/>
+      <ellipse cx="488" cy="268" rx="5" ry="3" fill="#FFFFFF" opacity="0.6"/>
+
+      <circle cx="475" cy="300" r="25" fill="url(#grapeGrad)"/>
+      <ellipse cx="467" cy="291" rx="6" ry="4" fill="#FFFFFF" opacity="0.6"/>
+
+      <!-- Grape Single Left Front -->
+      <circle cx="340" cy="380" r="24" fill="url(#grapeGrad)"/>
+      <ellipse cx="332" cy="372" rx="6" ry="4" fill="#FFFFFF" opacity="0.6"/>
+    </g>
+
+    <!-- 4. RIPE STRAWBERRIES (Vibrant Red with Gloss & Seeds) -->
+    <g filter="url(#fruitShadow)">
+      <!-- Strawberry Front Centerpiece (Cut Half) -->
+      <g transform="translate(415, 345) rotate(-5)">
+        <path d="M 0 -45 C 38 -45 55 5 28 45 C 10 65 0 70 -5 70 C -10 70 -20 65 -38 45 C -65 5 -48 -45 0 -45 Z" fill="url(#strawGrad)" stroke="#7F1D1D" stroke-width="2"/>
+        <!-- Inner Strawberry Core pattern -->
+        <path d="M 0 -30 C 20 -30 30 5 15 35 C 5 48 0 52 -2 52 C -5 52 -10 48 -20 35 C -35 5 -25 -30 0 -30 Z" fill="#FEE2E2" opacity="0.8"/>
+        <path d="M 0 -20 L 0 40 M -8 -10 L -18 15 M 8 -10 L 18 15" stroke="#EF4444" stroke-width="2" opacity="0.7"/>
+        <!-- White highlight gloss -->
+        <ellipse cx="-22" cy="-10" rx="6" ry="18" transform="rotate(-20 -22 -10)" fill="#FFFFFF" opacity="0.45"/>
+      </g>
+
+      <!-- Strawberry Top Left (Whole with Leaf) -->
+      <g transform="translate(330, 240) rotate(35)">
+        <path d="M 0 -32 C 26 -32 40 5 20 32 C 7 45 0 50 -3 50 C -6 50 -14 45 -26 32 C -45 5 -34 -32 0 -32 Z" fill="url(#strawGrad)"/>
+        <!-- Fresh Green Calyx / Leaves -->
+        <path d="M -5 -32 Q -22 -48 -35 -40 Q -20 -30 -10 -28 Q 0 -55 8 -52 Q 5 -30 15 -28 Q 30 -35 32 -48 Q 20 -32 5 -32 Z" fill="#15803D"/>
+      </g>
+    </g>
+
+    <!-- 5. FRESH MINT LEAF ACCENT -->
+    <g filter="url(#fruitShadow)">
+      <path d="M 400 290 C 430 260 460 270 455 295 C 445 320 410 310 400 290 Z" fill="#16A34A" stroke="#14532D" stroke-width="1.5"/>
+      <path d="M 402 291 Q 425 285 450 293" stroke="#86EFAC" stroke-width="2"/>
+      <path d="M 385 305 C 360 285 365 260 385 275 C 405 290 395 315 385 305 Z" fill="#22C55E" stroke="#14532D" stroke-width="1.5"/>
+    </g>
+
+    <!-- Sugar Glaze Sparkles -->
+    <g fill="#FFFFFF" opacity="0.85">
+      <circle cx="360" cy="330" r="3"/>
+      <circle cx="430" cy="270" r="2.5"/>
+      <circle cx="480" cy="340" r="3.5"/>
+      <circle cx="320" cy="290" r="2"/>
+      <polygon points="440,320 443,326 449,326 444,330 446,336 440,332 434,336 436,330 431,326 437,326" fill="#FFFBEB" opacity="0.7"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,73 @@
+{
+    "metadata": {
+        "file_name": "data_synced.json",
+        "purpose": "Daftar pengguna terdaftar dan log aktivitas login (keamanan terjamin: tanpa password/token)",
+        "last_synced_at": "2026-12-08T02:07:00+07:00",
+        "total_users": 2,
+        "total_logins_recorded": 4
+    },
+    "users": [
+        {
+            "id": 10,
+            "name": "pikaa",
+            "email": "cindy@gmail.com",
+            "phone": "08819001757",
+            "role": "customer",
+            "registered_at": "2026-12-07T20:30:25+07:00",
+            "last_login_at": "2026-12-08T02:07:00+07:00",
+            "login_count": 3
+        },
+        {
+            "id": 1,
+            "name": "Admin NIAL KITCHEN",
+            "email": "admin@nialkitchen.com",
+            "phone": "088989815771",
+            "role": "admin",
+            "registered_at": "2026-11-24T10:56:16+07:00",
+            "last_login_at": "2026-12-08T01:46:21+07:00",
+            "login_count": 1
+        }
+    ],
+    "login_history": [
+        {
+            "user_id": 10,
+            "name": "pikaa",
+            "email": "cindy@gmail.com",
+            "role": "customer",
+            "login_time": "2026-12-08T02:07:00+07:00",
+            "ip_address": "127.0.0.1",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+            "status": "success"
+        },
+        {
+            "user_id": 1,
+            "name": "Admin NIAL KITCHEN",
+            "email": "admin@nialkitchen.com",
+            "role": "admin",
+            "login_time": "2026-12-08T01:46:21+07:00",
+            "ip_address": "127.0.0.1",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+            "status": "success"
+        },
+        {
+            "user_id": 10,
+            "name": "pikaa",
+            "email": "cindy@gmail.com",
+            "role": "customer",
+            "login_time": "2026-12-08T00:38:38+07:00",
+            "ip_address": "127.0.0.1",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+            "status": "success"
+        },
+        {
+            "user_id": 10,
+            "name": "pikaa",
+            "email": "cindy@gmail.com",
+            "role": "customer",
+            "login_time": "2026-12-07T20:30:25+07:00",
+            "ip_address": "127.0.0.1",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "status": "success"
+        }
+    ]
+}
